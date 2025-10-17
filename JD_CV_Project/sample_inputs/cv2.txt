@@ -1,0 +1,3 @@
+
+Front-end izstrādātājs ar pieredzi React un HTML/CSS.
+Nav darba ar Python vai SQL.

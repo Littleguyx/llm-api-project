@@ -1,0 +1,15 @@
+{
+    "match_score": 0,
+    "summary": "Kandidāts ir front-end izstrādātājs bez pieredzes Python un SQL, kas ir būtiskas prasības šai pozīcijai. Nav atbilstības darba aprakstam.",
+    "strengths": [],
+    "missing_requirements": [
+        "Python izstrādātāja pieredze",
+        "Datu analīzes pieredze",
+        "API integrācijas pieredze",
+        "SQL pieredze",
+        "Zināšanas par Git",
+        "Zināšanas par Docker",
+        "Zināšanas par REST servisiem"
+    ],
+    "verdict": "not a match"
+}

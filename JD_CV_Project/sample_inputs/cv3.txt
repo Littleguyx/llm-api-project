@@ -1,0 +1,2 @@
+
+Datu analītiķis ar Python un SQL pieredzi, bet nav Docker zināšanu.

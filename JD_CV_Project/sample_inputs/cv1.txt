@@ -1,0 +1,3 @@
+
+Python izstrādātājs ar pieredzi datu analīzē un Flask lietotnēm.
+Darbs ar Git un REST API.

@@ -1,0 +1,16 @@
+{
+    "match_score": 43,
+    "summary": "Kandidātam ir spēcīgas pamatzināšanas Python, SQL un datu analīzē, kas atbilst darba apraksta galvenajām prasībām. Tomēr trūkst pieredzes ar API integrāciju, Git, Docker (kas ir tieši norādīts kā trūkstošs) un REST servisiem, kas ir svarīgi Python izstrādātāja lomai, samazinot kopējo atbilstību.",
+    "strengths": [
+        "Pieredze Python programmēšanā",
+        "Pieredze datu analīzē",
+        "Zināšanas par SQL"
+    ],
+    "missing_requirements": [
+        "API integrācija",
+        "Git zināšanas",
+        "Docker zināšanas",
+        "REST servisu pieredze"
+    ],
+    "verdict": "possible match"
+}

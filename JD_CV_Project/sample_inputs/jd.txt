@@ -1,0 +1,3 @@
+
+Meklējam Python izstrādātāju ar pieredzi datu analīzē, API integrācijā un SQL.
+Nepieciešamas zināšanas par Git, Docker un REST servisiem.
